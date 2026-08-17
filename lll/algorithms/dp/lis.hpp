@@ -3,7 +3,6 @@
 #include <algorithm>
 #include <concepts>
 #include <functional>
-#include <ranges>
 #include <span>
 #include <vector>
 
